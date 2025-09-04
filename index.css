@@ -1,0 +1,45 @@
+body{
+	display: flex;
+	flex-direction: column;
+	align-content: center;
+	justify-content: center;
+	align-items: center;
+	background-image: url('background.jpg');
+	font-family: sans-serif;
+	height: 70vh;
+}
+
+.landing{
+	width: 40vw;
+
+}
+
+h1{
+	color: white;
+	font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6em;
+
+}
+
+
+hr{
+	margin-top: -10vh;
+}
+
+button{
+	font-size: 24px;
+	border-radius: 8px;
+	padding: 8px;
+	border: none;
+	background-color: rgba(255, 255, 255, 0.3);
+	font-family: 'time new roman';
+	margin: 4px;
+	width: 8vw;
+}
+
+.difference{
+	position: relative;
+	left: 24vw;
+}
